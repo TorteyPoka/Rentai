@@ -1,2 +1,2 @@
 # Rentai
-Rent Pr AI models with local currency. Enjoy pay as you go service to its max.
+Rent Pro AI models with local currency prepaid system. Enjoy pay as you go service to its max.
